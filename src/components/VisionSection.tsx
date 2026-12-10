@@ -13,10 +13,10 @@ export function VisionSection() {
         <Reveal>
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+              <p className="text-sm font-medium text-[#0F4C81]">
                 {t.vision.eyebrow}
               </p>
-              <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
                 {t.vision.title}
               </h2>
               <p className="mt-4 text-base leading-relaxed text-slate-600">{t.vision.lead}</p>
@@ -44,7 +44,7 @@ export function VisionSection() {
                     </span>
                   </div>
                   <h3 className="mt-5 text-base font-semibold text-[#0B1F3A]">{pillar.title}</h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                  <p className="mt-3 text-sm leading-relaxed text-slate-600">
                     {pillar.description}
                   </p>
                 </div>

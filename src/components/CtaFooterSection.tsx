@@ -38,10 +38,10 @@ export function CtaFooterSection() {
             <div className="rounded-2xl border border-slate-200 bg-[#F6F8FB] p-8 sm:p-12 lg:p-14">
               <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
                 <div className="lg:col-span-7">
-                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+                  <p className="text-sm font-medium text-[#0F4C81]">
                     {t.cta.eyebrow}
                   </p>
-                  <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.25rem] lg:leading-tight">
+                  <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.25rem] lg:leading-tight">
                     {t.cta.title}
                   </h2>
                   <p className="mt-4 text-base leading-relaxed text-slate-600">
@@ -53,7 +53,7 @@ export function CtaFooterSection() {
                       href={whatsappUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F3A] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#122E54] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] focus-visible:ring-offset-2"
+                      className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F3A] px-6 py-4 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#122E54] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] focus-visible:ring-offset-2"
                     >
                       <MessageCircle className="h-4 w-4 text-sky-300" aria-hidden="true" />
                       <span>{t.cta.primaryButton}</span>
@@ -63,7 +63,7 @@ export function CtaFooterSection() {
                     <button
                       type="button"
                       onClick={() => setSpecsOpen(true)}
-                      className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-[#0B1F3A] transition-colors hover:border-[#0F4C81] hover:bg-slate-50 cursor-pointer"
+                      className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-4 text-sm font-semibold text-[#0B1F3A] transition-colors hover:border-[#0F4C81] hover:bg-slate-50 cursor-pointer"
                     >
                       <FileText className="h-4 w-4 text-[#0F4C81]" aria-hidden="true" />
                       <span>{t.cta.secondaryButton}</span>
@@ -74,10 +74,10 @@ export function CtaFooterSection() {
                 {/* Project Contacts Block */}
                 <div className="lg:col-span-5">
                   <div className="rounded-xl border border-slate-200 bg-white p-6">
-                    <div className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+                    <div className="text-sm font-medium text-slate-500">
                       {t.cta.contactsPlaceholderTitle}
                     </div>
-                    <dl className="mt-4 space-y-3.5">
+                    <dl className="mt-4 space-y-4">
                       {t.cta.contactsPlaceholderItems.map((item, idx) => (
                         <div
                           key={idx}
@@ -124,10 +124,10 @@ export function CtaFooterSection() {
 
             {/* Navigation Column */}
             <div className="lg:col-span-3">
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
+              <h3 className="text-sm font-medium text-white">
                 {t.footer.navigationTitle}
               </h3>
-              <ul className="mt-4 space-y-2.5">
+              <ul className="mt-4 space-y-3">
                 {navLinks.map((item) => (
                   <li key={item.href}>
                     <a
@@ -143,7 +143,7 @@ export function CtaFooterSection() {
 
             {/* Language Switcher Column */}
             <div className="lg:col-span-2">
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
+              <h3 className="text-sm font-medium text-white">
                 {t.footer.languageTitle}
               </h3>
               <div className="mt-4 flex flex-col gap-2">
@@ -171,7 +171,7 @@ export function CtaFooterSection() {
 
             {/* Contacts Column */}
             <div className="lg:col-span-3">
-              <h3 className="text-xs font-semibold uppercase tracking-wider text-white">
+              <h3 className="text-sm font-medium text-white">
                 {t.footer.contactsTitle}
               </h3>
               <a
@@ -216,7 +216,7 @@ export function CtaFooterSection() {
               <X className="h-5 w-5" />
             </button>
 
-            <h3 id="specs-modal-title" className="text-xl font-bold text-[#0B1F3A] pr-8">
+            <h3 id="specs-modal-title" className="text-xl font-semibold text-[#0B1F3A] pr-8">
               {t.modals.specsTitle}
             </h3>
             <p className="mt-1.5 text-sm text-slate-600">{t.modals.specsSubtitle}</p>
@@ -232,7 +232,7 @@ export function CtaFooterSection() {
                       >
                         {row.parameter}
                       </th>
-                      <td className="font-mono-tech px-4 py-3 text-xs font-semibold text-[#0B1F3A] sm:text-[13px]">
+                      <td className="font-mono-tech px-4 py-3 text-xs font-semibold text-[#0B1F3A] sm:text-sm">
                         {row.value}
                       </td>
                     </tr>

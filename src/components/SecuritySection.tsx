@@ -10,10 +10,10 @@ export function SecuritySection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+            <p className="text-sm font-medium text-[#0F4C81]">
               {t.security.eyebrow}
             </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
               {t.security.title}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">{t.security.lead}</p>
@@ -136,7 +136,7 @@ export function SecuritySection() {
 
               {/* Threats protection strip */}
               <div className="rounded-xl border border-slate-200 bg-white p-4">
-                <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0F4C81]">
+                <div className="flex items-center gap-2 text-sm font-medium text-[#0F4C81]">
                   <Shield className="h-4 w-4" aria-hidden="true" />
                   <span>{t.security.threatsTitle}</span>
                 </div>
@@ -160,7 +160,7 @@ export function SecuritySection() {
                     key={idx}
                     className="rounded-xl border border-slate-200/90 bg-white p-5 transition-colors hover:border-[#0F4C81]/40"
                   >
-                    <div className="flex items-center gap-2.5">
+                    <div className="flex items-center gap-3">
                       <span className="font-mono-tech rounded bg-[#0F4C81]/10 px-2 py-0.5 text-[11px] font-semibold text-[#0F4C81]">
                         {layer.tag}
                       </span>
@@ -181,7 +181,7 @@ export function SecuritySection() {
                 </div>
                 <dl className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
                   {t.security.civilSpecs.map((spec, idx) => (
-                    <div key={idx} className="rounded-lg border border-slate-200/80 bg-white p-3.5">
+                    <div key={idx} className="rounded-lg border border-slate-200/80 bg-white p-4">
                       <dt className="text-[11px] font-medium text-slate-500">{spec.label}</dt>
                       <dd className="font-mono-tech mt-1 text-sm font-semibold text-[#0B1F3A]">
                         {spec.value}
@@ -199,7 +199,7 @@ export function SecuritySection() {
                 </div>
                 <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
                   {t.security.conduits.map((c, idx) => (
-                    <div key={idx} className="rounded-lg bg-[#F6F8FB] p-3.5">
+                    <div key={idx} className="rounded-lg bg-[#F6F8FB] p-4">
                       <div className="flex items-center gap-1.5 text-xs font-semibold text-[#0B1F3A]">
                         <Lock className="h-3.5 w-3.5 text-[#0F4C81]" aria-hidden="true" />
                         <span>{c.name}</span>

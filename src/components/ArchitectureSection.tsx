@@ -13,10 +13,10 @@ export function ArchitectureSection() {
         <Reveal>
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+              <p className="text-sm font-medium text-[#0F4C81]">
                 {t.architecture.eyebrow}
               </p>
-              <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
                 {t.architecture.title}
               </h2>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
@@ -30,7 +30,7 @@ export function ArchitectureSection() {
                 type="button"
                 onClick={() => setOutageMode(false)}
                 aria-pressed={!outageMode}
-                className={`inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold transition-colors cursor-pointer sm:text-sm ${
+                className={`inline-flex items-center gap-2 rounded-lg px-4 py-3 text-xs font-semibold transition-colors cursor-pointer sm:text-sm ${
                   !outageMode
                     ? 'bg-[#0B1F3A] text-white shadow-xs'
                     : 'text-slate-600 hover:text-[#0B1F3A]'
@@ -43,7 +43,7 @@ export function ArchitectureSection() {
                 type="button"
                 onClick={() => setOutageMode(true)}
                 aria-pressed={outageMode}
-                className={`inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-xs font-semibold transition-colors cursor-pointer sm:text-sm ${
+                className={`inline-flex items-center gap-2 rounded-lg px-4 py-3 text-xs font-semibold transition-colors cursor-pointer sm:text-sm ${
                   outageMode
                     ? 'bg-amber-600 text-white shadow-xs'
                     : 'text-slate-600 hover:text-[#0B1F3A]'
@@ -279,10 +279,10 @@ export function ArchitectureSection() {
             {/* 0 ms Card */}
             <div className="lg:col-span-4 flex flex-col justify-between rounded-2xl border border-[#0B1F3A] bg-[#0B1F3A] p-7 text-white">
               <div>
-                <div className="text-xs font-semibold uppercase tracking-wider text-sky-300">
+                <div className="text-sm font-medium text-sky-300">
                   {t.architecture.transferTimeLabel}
                 </div>
-                <div className="font-mono-tech mt-3 text-5xl font-bold tracking-tight text-white">
+                <div className="font-mono-tech mt-3 text-5xl font-semibold tracking-tight text-white">
                   {t.architecture.transferTimeValue}
                 </div>
                 <p className="mt-2 text-sm text-slate-300">{t.architecture.transferTimeSub}</p>
@@ -299,7 +299,7 @@ export function ArchitectureSection() {
               </h3>
               <ul className="mt-4 space-y-3">
                 {t.architecture.outagePoints.map((pt, idx) => (
-                  <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-600">
+                  <li key={idx} className="flex items-start gap-3 text-sm text-slate-600">
                     <Check className="mt-0.5 h-4 w-4 shrink-0 text-[#0F4C81]" aria-hidden="true" />
                     <span>{pt}</span>
                   </li>
@@ -310,7 +310,7 @@ export function ArchitectureSection() {
             {/* Prevents */}
             <div className="lg:col-span-4 rounded-2xl border border-slate-200 bg-white p-6">
               <div className="flex items-center gap-2">
-                <ShieldAlert className="h-4 w-4 text-[#0891B2]" aria-hidden="true" />
+                <ShieldAlert className="h-4 w-4 text-[#0F4C81]" aria-hidden="true" />
                 <h3 className="text-base font-semibold text-[#0B1F3A]">
                   {t.architecture.preventsTitle}
                 </h3>
@@ -319,9 +319,9 @@ export function ArchitectureSection() {
                 {t.architecture.prevents.map((item, idx) => (
                   <li
                     key={idx}
-                    className="flex items-center gap-2.5 rounded-lg bg-[#F6F8FB] px-3.5 py-2.5 text-sm font-medium text-slate-700"
+                    className="flex items-center gap-3 rounded-lg bg-[#F6F8FB] px-4 py-3 text-sm font-medium text-slate-700"
                   >
-                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#0891B2]" />
+                    <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#0F4C81]" />
                     <span>{item}</span>
                   </li>
                 ))}

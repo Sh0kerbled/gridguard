@@ -27,10 +27,10 @@ export function MonitoringSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+            <p className="text-sm font-medium text-[#0F4C81]">
               {t.monitoring.eyebrow}
             </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
               {t.monitoring.title}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">{t.monitoring.lead}</p>
@@ -38,10 +38,10 @@ export function MonitoringSection() {
 
           {/* 6 SNMP Monitored Parameters */}
           <div className="mt-10">
-            <h3 className="text-xs font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="text-sm font-medium text-slate-500">
               {t.monitoring.snmpTitle}
             </h3>
-            <div className="mt-4 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-6">
+            <div className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-6">
               {t.monitoring.snmpParameters.map((param, idx) => {
                 const Icon = SNMP_ICONS[idx] ?? Activity;
                 return (
@@ -49,7 +49,7 @@ export function MonitoringSection() {
                     key={idx}
                     className="rounded-xl border border-slate-200/90 bg-white p-4"
                   >
-                    <Icon className="h-4.5 w-4.5 text-[#0F4C81]" aria-hidden="true" />
+                    <Icon className="h-4 w-4 text-[#0F4C81]" aria-hidden="true" />
                     <div className="mt-3 text-xs font-semibold text-[#0B1F3A]">{param.label}</div>
                     <div className="mt-1 text-[11px] leading-snug text-slate-500">
                       {param.detail}
@@ -63,7 +63,7 @@ export function MonitoringSection() {
           {/* Conceptual Control Center Dashboard (Explicitly Demo) */}
           <div className="mt-10 overflow-hidden rounded-2xl border border-slate-300/80 bg-[#0B1F3A] text-white shadow-[0_18px_40px_-24px_rgba(11,31,58,0.45)]">
             {/* Explicit Demo Notice Banner */}
-            <div className="flex items-start gap-2.5 border-b border-white/10 bg-sky-500/15 px-5 py-3 text-xs text-sky-100">
+            <div className="flex items-start gap-3 border-b border-white/10 bg-sky-500/15 px-5 py-3 text-xs text-sky-100">
               <Info className="mt-0.5 h-4 w-4 shrink-0 text-sky-300" aria-hidden="true" />
               <span>{t.monitoring.demoBanner}</span>
             </div>
@@ -76,15 +76,15 @@ export function MonitoringSection() {
                   </h3>
                   <p className="mt-0.5 text-xs text-slate-300">{t.monitoring.dashboardSubtitle}</p>
                 </div>
-                <span className="font-mono-tech self-start rounded bg-white/10 px-2.5 py-1 text-[11px] font-medium text-sky-300 sm:self-auto">
+                <span className="font-mono-tech self-start rounded bg-white/10 px-3 py-1 text-[11px] font-medium text-sky-300 sm:self-auto">
                   {t.monitoring.dashboardBadge}
                 </span>
               </div>
 
               <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12">
                 {/* Node selector list */}
-                <div className="lg:col-span-4 space-y-2.5">
-                  <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                <div className="lg:col-span-4 space-y-3">
+                  <div className="text-xs font-medium text-slate-400">
                     {t.monitoring.nodeSelectorLabel}
                   </div>
                   {t.monitoring.demoNodes.map((node, idx) => {
@@ -102,7 +102,7 @@ export function MonitoringSection() {
                         type="button"
                         onClick={() => setSelectedIndex(idx)}
                         aria-pressed={selected}
-                        className={`w-full rounded-xl border p-3.5 text-left transition-colors cursor-pointer ${
+                        className={`w-full rounded-xl border p-4 text-left transition-colors cursor-pointer ${
                           selected
                             ? 'border-sky-400/60 bg-white/10'
                             : 'border-white/10 bg-white/[0.03] hover:bg-white/[0.07]'
@@ -136,7 +136,7 @@ export function MonitoringSection() {
                       </div>
                     </div>
                     <span
-                      className={`font-mono-tech rounded-md px-2.5 py-1 text-xs font-semibold ${
+                      className={`font-mono-tech rounded-md px-3 py-1 text-xs font-semibold ${
                         activeNode.statusType === 'warning'
                           ? 'bg-amber-500/20 text-amber-300 border border-amber-400/30'
                           : activeNode.statusType === 'standby'
@@ -150,7 +150,7 @@ export function MonitoringSection() {
 
                   {/* Telemetry grid */}
                   <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-3.5">
+                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-4">
                       <div className="text-[11px] text-slate-400">
                         {t.monitoring.metricsLabels.inputVoltage}
                       </div>
@@ -158,7 +158,7 @@ export function MonitoringSection() {
                         {activeNode.inputV}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-3.5">
+                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-4">
                       <div className="text-[11px] text-slate-400">
                         {t.monitoring.metricsLabels.outputVoltage}
                       </div>
@@ -166,7 +166,7 @@ export function MonitoringSection() {
                         {activeNode.outputV}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-3.5">
+                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-4">
                       <div className="text-[11px] text-slate-400">
                         {t.monitoring.metricsLabels.load}
                       </div>
@@ -174,7 +174,7 @@ export function MonitoringSection() {
                         {activeNode.loadPct}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-3.5">
+                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-4">
                       <div className="text-[11px] text-slate-400">
                         {t.monitoring.metricsLabels.batteryHealth}
                       </div>
@@ -182,7 +182,7 @@ export function MonitoringSection() {
                         {activeNode.batteryPct}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-3.5">
+                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-4">
                       <div className="text-[11px] text-slate-400">
                         {t.monitoring.metricsLabels.internalTemp}
                       </div>
@@ -190,7 +190,7 @@ export function MonitoringSection() {
                         {activeNode.tempC}
                       </div>
                     </div>
-                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-3.5">
+                    <div className="rounded-lg border border-white/8 bg-white/[0.04] p-4">
                       <div className="text-[11px] text-slate-400">
                         {t.monitoring.metricsLabels.doorStatus}
                       </div>
@@ -202,14 +202,14 @@ export function MonitoringSection() {
 
                   {/* Event History */}
                   <div className="border-t border-white/10 pt-4">
-                    <div className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                    <div className="text-xs font-medium text-slate-400">
                       {t.monitoring.eventLogTitle}
                     </div>
-                    <div className="mt-2.5 space-y-2">
+                    <div className="mt-3 space-y-2">
                       {activeNode.events.map((ev, i) => (
                         <div
                           key={i}
-                          className="flex items-start gap-2.5 rounded-lg bg-white/[0.03] px-3 py-2 text-xs text-slate-200"
+                          className="flex items-start gap-3 rounded-lg bg-white/[0.03] px-3 py-2 text-xs text-slate-200"
                         >
                           <span className="font-mono-tech shrink-0 text-slate-400">{ev.time}</span>
                           {ev.type === 'warn' ? (
@@ -258,7 +258,7 @@ export function MonitoringSection() {
               ))}
             </div>
 
-            <div className="mt-6 rounded-xl border-l-4 border-[#0891B2] bg-[#F6F8FB] px-4 py-3 text-sm font-medium text-[#0B1F3A]">
+            <div className="mt-6 rounded-xl border-l-4 border-[#0F4C81] bg-[#F6F8FB] px-4 py-3 text-sm font-medium text-[#0B1F3A]">
               {t.monitoring.maintenanceOutcome}
             </div>
           </div>

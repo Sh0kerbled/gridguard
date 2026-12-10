@@ -1,4 +1,4 @@
-import { ArrowRight, BarChart3, ShieldCheck } from 'lucide-react';
+import { ArrowRight, BarChart3 } from 'lucide-react';
 import { useI18n } from '../i18n';
 
 export function HeroSection() {
@@ -13,12 +13,8 @@ export function HeroSection() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-10">
           {/* Left column: Authoritative Typography & CTAs */}
           <div className="lg:col-span-6 xl:col-span-6">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#0F4C81]/20 bg-[#0F4C81]/[0.05] px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#0F4C81]">
-              <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span>{t.hero.eyebrow}</span>
-            </div>
 
-            <h1 className="mt-6 text-3xl font-bold tracking-tight text-[#0B1F3A] sm:text-4xl lg:text-[2.65rem] lg:leading-[1.15]">
+            <h1 className="text-3xl font-semibold tracking-tight text-[#0B1F3A] sm:text-4xl lg:text-[2.65rem] lg:leading-[1.15]">
               {t.hero.title}
             </h1>
 
@@ -29,7 +25,7 @@ export function HeroSection() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
                 href="#solution"
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F3A] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#122E54] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] focus-visible:ring-offset-2"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F3A] px-6 py-4 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#122E54] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] focus-visible:ring-offset-2"
               >
                 <span>{t.hero.primaryCta}</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -37,7 +33,7 @@ export function HeroSection() {
 
               <a
                 href="#pilot"
-                className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-[#0B1F3A] transition-colors hover:border-[#0F4C81] hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] focus-visible:ring-offset-2"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-6 py-4 text-sm font-semibold text-[#0B1F3A] transition-colors hover:border-[#0F4C81] hover:bg-slate-50 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] focus-visible:ring-offset-2"
               >
                 <BarChart3 className="h-4 w-4 text-[#0F4C81]" aria-hidden="true" />
                 <span>{t.hero.secondaryCta}</span>
@@ -76,7 +72,7 @@ export function HeroSection() {
               <div className="font-mono-tech text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-[1.65rem]">
                 {metric.value}
               </div>
-              <div className="mt-1.5 text-xs leading-snug text-slate-600 sm:text-[13px]">
+              <div className="mt-1.5 text-xs leading-snug text-slate-600 sm:text-sm">
                 {metric.label}
               </div>
             </div>

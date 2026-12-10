@@ -23,10 +23,10 @@ export function Header() {
 
   const navLinks = [
     { href: '#overview', label: t.nav.overview },
+    { href: '#technology', label: t.nav.technology },
     { href: '#problem', label: t.nav.problem },
     { href: '#solution', label: t.nav.solution },
     { href: '#pilot', label: t.nav.pilot },
-    { href: '#technology', label: t.nav.technology },
     { href: '#vision', label: t.nav.vision },
   ];
 
@@ -52,7 +52,7 @@ export function Header() {
             className="min-w-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#0F4C81] rounded-lg"
             aria-label={t.brand.name}
           >
-            <Logo hideSubtitleMobile />
+            <Logo compact />
           </a>
 
           <div className="hidden xl:flex items-center gap-7">
@@ -61,7 +61,7 @@ export function Header() {
                 <a
                   key={item.href}
                   href={item.href}
-                  className="text-[13.5px] font-medium text-slate-600 transition-colors hover:text-[#0B1F3A] focus:outline-none focus-visible:text-[#0F4C81] whitespace-nowrap"
+                  className="text-sm font-medium text-slate-600 transition-colors hover:text-[#0B1F3A] focus:outline-none focus-visible:text-[#0F4C81] whitespace-nowrap"
                 >
                   {item.label}
                 </a>
@@ -84,7 +84,7 @@ export function Header() {
                     onClick={() => setLang(item.code)}
                     aria-label={item.aria}
                     aria-pressed={active}
-                    className={`rounded-md px-2.5 py-1 text-xs font-semibold tracking-wide transition-colors cursor-pointer ${
+                    className={`rounded-md px-3 py-1 text-xs font-semibold tracking-wide transition-colors cursor-pointer ${
                       active
                         ? 'bg-[#0B1F3A] text-white shadow-xs'
                         : 'text-slate-600 hover:text-[#0B1F3A]'
@@ -144,7 +144,7 @@ export function Header() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="rounded-lg px-3 py-2.5 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0B1F3A]"
+                  className="rounded-lg px-3 py-3 text-sm font-medium text-slate-700 hover:bg-slate-50 hover:text-[#0B1F3A]"
                 >
                   {item.label}
                 </a>

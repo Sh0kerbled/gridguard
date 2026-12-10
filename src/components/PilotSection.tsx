@@ -1,4 +1,4 @@
-import { CheckCircle2, MapPin, Info } from 'lucide-react';
+import { CheckCircle2, Info } from 'lucide-react';
 import { useI18n } from '../i18n';
 import { Reveal } from './Reveal';
 
@@ -18,14 +18,10 @@ export function PilotSection() {
           {/* Header with Kazakhstan Pilot Emphasis */}
           <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-400/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-sky-300">
-                <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                <span>{t.pilot.kazakhstanBadge}</span>
-              </div>
-              <p className="mt-5 text-xs font-semibold uppercase tracking-[0.14em] text-sky-300/90">
+              <p className="text-sm font-medium text-sky-300/90">
                 {t.pilot.eyebrow}
               </p>
-              <h2 className="mt-2.5 text-2xl font-bold tracking-tight text-white sm:text-3xl lg:text-[2.25rem] lg:leading-tight">
+              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl lg:text-[2.25rem] lg:leading-tight">
                 {t.pilot.title}
               </h2>
               <p className="mt-3 text-base leading-relaxed text-slate-300">
@@ -34,7 +30,7 @@ export function PilotSection() {
             </div>
 
             <div className="max-w-md rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-xs leading-relaxed text-slate-300">
-              <div className="flex items-start gap-2.5">
+              <div className="flex items-start gap-3">
                 <Info className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" aria-hidden="true" />
                 <span>{t.pilot.presentationNote}</span>
               </div>
@@ -49,7 +45,7 @@ export function PilotSection() {
                 className="rounded-xl border border-white/12 bg-white/[0.05] p-6 backdrop-blur-xs"
               >
                 <div className="flex items-baseline gap-2">
-                  <span className="font-mono-tech text-4xl font-bold tracking-tight text-white sm:text-[2.6rem]">
+                  <span className="font-mono-tech text-4xl font-semibold tracking-tight text-white sm:text-[2.6rem]">
                     {kpi.value}
                   </span>
                   {kpi.unit && (
@@ -81,12 +77,12 @@ export function PilotSection() {
               </figure>
 
               <div className="rounded-xl border border-white/12 bg-white/[0.04] p-6">
-                <h3 className="text-xs font-semibold uppercase tracking-wider text-sky-300">
+                <h3 className="text-sm font-medium text-sky-300">
                   {t.pilot.profileTitle}
                 </h3>
                 <dl className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
                   {t.pilot.profile.map((item, idx) => (
-                    <div key={idx} className="border-l-2 border-sky-400/40 pl-3.5">
+                    <div key={idx} className="border-l-2 border-sky-400/40 pl-4">
                       <dt className="text-xs text-slate-400">{item.label}</dt>
                       <dd className="mt-0.5 text-sm font-semibold text-white">{item.value}</dd>
                     </div>
@@ -105,7 +101,7 @@ export function PilotSection() {
                   {t.pilot.results.map((res, idx) => (
                     <div
                       key={idx}
-                      className="flex items-start gap-3.5 rounded-xl border border-white/8 bg-white/[0.03] p-4"
+                      className="flex items-start gap-4 rounded-xl border border-white/8 bg-white/[0.03] p-4"
                     >
                       <CheckCircle2
                         className="mt-0.5 h-5 w-5 shrink-0 text-sky-400"

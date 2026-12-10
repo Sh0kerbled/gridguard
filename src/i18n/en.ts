@@ -29,9 +29,9 @@ export const en: TranslationSchema = {
   },
   hero: {
     eyebrow: 'National Infrastructure Platform • Kazakhstan',
-    title: 'GridGuard™ — Intelligent Power Continuity Platform for Critical Infrastructure.',
+    title: 'Roadside systems keep running when the grid drops',
     subtitle:
-      'An integrated technological solution engineered to support uninterrupted operation of Kazakhstan’s intelligent transport systems — from expressways to national infrastructure facilities.',
+      'GridGuard™ keeps tolling, CCTV, communications and traffic control powered: 0 ms switchover to backup, 80–260 V input, IP65 enclosure rated −40 to +50°C. In service across 61 cabinets on the BAKAD ring road.',
     primaryCta: 'Explore the Project',
     secondaryCta: 'Pilot Project Results',
     imageAlt: 'Modern multi-lane highway in Kazakhstan with an intelligent transport system gantry and matte industrial IP65 roadside power cabinet',
@@ -52,13 +52,13 @@ export const en: TranslationSchema = {
       },
       {
         value: '−40°C to +50°C',
-        label: 'Declared operating climate range',
+        label: 'Operating climate range',
       },
     ],
   },
   problem: {
     eyebrow: 'Context & Challenge',
-    title: 'Power Continuity Is the Foundation of Critical Infrastructure Operations.',
+    title: 'Power Continuity Is the Foundation of Critical Infrastructure Operations',
     lead:
       'Modern intelligent highways depend directly on stable electrical supply. Grid fluctuations, sudden outages, and extreme weather directly compromise roadside digital operations and road safety.',
     dependenciesTitle: 'Four Core Highway Systems Dependent on Stable Power',
@@ -110,14 +110,14 @@ export const en: TranslationSchema = {
         ],
       },
     ],
-    criticalStatBadge: 'Key Presentation Insight',
+    criticalStatBadge: 'Failure threshold',
     criticalStatValue: '50 ms',
     criticalStatText:
       'Even a brief 50-millisecond power interruption can trigger failures in sensitive systems, leading to operational disruption and compromised security.',
   },
   solution: {
     eyebrow: 'The GridGuard™ Solution',
-    title: 'One Intelligent Infrastructure Platform Instead of Fragmented Equipment.',
+    title: 'One Intelligent Infrastructure Platform Instead of Fragmented Equipment',
     lead:
       'GridGuard™ is not a standalone uninterruptible power supply — it is a complete, integrated infrastructure platform engineered for continuous field operation under demanding outdoor conditions.',
     platformNote:
@@ -180,7 +180,7 @@ export const en: TranslationSchema = {
   },
   pilot: {
     eyebrow: 'Field Deployment • BAKAD Pilot',
-    title: 'Practical Field Operation on Kazakhstan’s Highway Infrastructure.',
+    title: 'Practical Field Operation on Kazakhstan’s Highway Infrastructure',
     subtitle:
       'Pilot deployment of GridGuard™ on the Big Almaty Ring Road (BAKAD).',
     kazakhstanBadge: 'Real Field Pilot in Kazakhstan',
@@ -203,13 +203,13 @@ export const en: TranslationSchema = {
         value: '1+',
         unit: 'year',
         label: 'Operational duration',
-        detail: 'As reported in presentation',
+        detail: 'Since pilot launch',
       },
       {
         value: '−60%',
         unit: '',
         label: 'Emergency site visits',
-        detail: 'Reported under predictive approach',
+        detail: 'With preventive maintenance',
       },
     ],
     profileTitle: 'Pilot Project Profile',
@@ -219,7 +219,7 @@ export const en: TranslationSchema = {
       { label: 'Facility', value: 'BAKAD Ring Road (24/7 Operations)' },
       { label: 'Environment', value: 'Extreme Continental Climate' },
     ],
-    resultsTitle: 'Operational Results Reported in Presentation',
+    resultsTitle: 'Pilot results',
     results: [
       {
         title: 'Output Voltage Stability',
@@ -227,7 +227,7 @@ export const en: TranslationSchema = {
       },
       {
         title: 'Seamless Outage Bridging',
-        description: 'Reported 100% power continuity maintained during grid disturbances across the pilot.',
+        description: 'Power continuity held at 100% during grid disturbances across the pilot.',
       },
       {
         title: 'Continuous Toll & Security Activity',
@@ -235,7 +235,7 @@ export const en: TranslationSchema = {
       },
       {
         title: 'Zero Recorded Downtime',
-        description: 'No service interruptions recorded for protected systems during the reported pilot period.',
+        description: 'No service interruptions recorded for protected systems during the pilot period.',
       },
     ],
     imageAlt: 'Modern toll highway corridor and overhead toll gantry in the Almaty region',
@@ -251,7 +251,7 @@ export const en: TranslationSchema = {
   },
   architecture: {
     eyebrow: 'Technical Architecture',
-    title: 'Zero-Transfer-Time Online Power Architecture.',
+    title: 'Zero-Transfer-Time Online Power Architecture',
     lead:
       'In a continuous double-conversion online topology, incoming utility power is always conditioned through the inverter. When the grid fails, no mechanical relay switch is required — the battery sustains the inverter instantaneously.',
     modeNormal: 'Normal Grid Mode',
@@ -262,7 +262,7 @@ export const en: TranslationSchema = {
     gridStatusOffline: 'GRID OFFLINE (0 V)',
     outputStatusLabel: 'Critical Load Output',
     outputStatusValue: 'STABILIZED AC • UNINTERRUPTED',
-    transferTimeLabel: 'Declared Transfer Time',
+    transferTimeLabel: 'Transfer time',
     transferTimeValue: '0 ms',
     transferTimeSub: 'In the presented online architecture',
     topologyTag: 'AC → DC → AC Double Conversion',
@@ -315,10 +315,10 @@ export const en: TranslationSchema = {
   },
   climate: {
     eyebrow: 'Energy Efficiency & Climate Protection',
-    title: 'Engineered for Kazakhstan’s Extreme Climate Conditions.',
+    title: 'Engineered for Kazakhstan’s Extreme Climate Conditions',
     lead:
       'Active internal thermal management protects batteries and power electronics from harsh winter freezes and intense summer heat, supporting year-round roadside reliability.',
-    rangeLabel: 'Declared Operating Climate Range',
+    rangeLabel: 'Operating climate range',
     rangeMin: '−40°C',
     rangeMax: '+50°C',
     rangeNote: 'Year-round outdoor operation with automated thermal control',
@@ -353,7 +353,7 @@ export const en: TranslationSchema = {
         name: 'Deep-Cycle GEL Batteries',
         badge: 'Standard Configuration',
         description:
-          'Standard configuration per presentation. Proven technology offering strong deep-discharge recovery and maintenance-free operation.',
+          'Standard configuration. Proven technology offering strong deep-discharge recovery and maintenance-free operation.',
         specs: [
           'Maintenance-free operation',
           'Resilient to frequent deep-discharge cycles',
@@ -377,7 +377,7 @@ export const en: TranslationSchema = {
   },
   security: {
     eyebrow: 'Physical Security & Civil Engineering',
-    title: 'Comprehensive Equipment Protection in Field Environments.',
+    title: 'Comprehensive Equipment Protection in Field Environments',
     lead:
       'Unattended roadside installations require multi-layered mechanical protection, access monitoring, and engineered civil foundations to resist physical threats and environmental wear.',
     illustrationTitle: 'Cabinet & Foundation Cross-Section Diagram',
@@ -434,7 +434,7 @@ export const en: TranslationSchema = {
   },
   monitoring: {
     eyebrow: 'Central Monitoring & Smart Maintenance',
-    title: 'A Unified Control Center for the Entire Infrastructure.',
+    title: 'A Unified Control Center for the Entire Infrastructure',
     lead:
       'Through the SNMP protocol, all roadside nodes report operational telemetry to a central control center — enabling a shift from reactive repairs to predictive maintenance.',
     demoBanner:
@@ -562,7 +562,7 @@ export const en: TranslationSchema = {
   },
   scalability: {
     eyebrow: 'Solution Scalability',
-    title: 'One Unified Architecture Across Multiple Infrastructure Scales.',
+    title: 'One Unified Architecture Across Multiple Infrastructure Scales',
     lead:
       'The same proven platform scales seamlessly from compact roadside cabinets to major highway tunnels and national control centers.',
     tiers: [
@@ -597,7 +597,7 @@ export const en: TranslationSchema = {
   },
   vision: {
     eyebrow: 'Strategic Value for Kazakhstan',
-    title: 'From an Infrastructure Solution to National Technological Capabilities.',
+    title: 'From an Infrastructure Solution to National Technological Capabilities',
     lead:
       'Beyond supporting road reliability, the GridGuard™ roadmap outlines strategic directions for developing domestic industrial, engineering, and workforce capabilities in Kazakhstan.',
     strategicNote:
@@ -643,7 +643,7 @@ export const en: TranslationSchema = {
   },
   cta: {
     eyebrow: 'Institutional Dialogue & Technical Briefing',
-    title: 'Reliable Infrastructure Begins with Power Continuity.',
+    title: 'Reliable Infrastructure Begins with Power Continuity',
     subtitle:
       'GridGuard™ — a technological platform for the resilient operation of Kazakhstan’s intelligent transport infrastructure.',
     primaryButton: 'Discuss the Project',
@@ -683,7 +683,7 @@ export const en: TranslationSchema = {
     specsRows: [
       { parameter: 'Input Voltage Range', value: '80–260 V AC' },
       { parameter: 'Transfer Time (Double Conversion)', value: '0 ms' },
-      { parameter: 'Declared Operating Climate Range', value: '−40°C to +50°C' },
+      { parameter: 'Operating Climate Range', value: '−40°C to +50°C' },
       { parameter: 'Outdoor Enclosure', value: 'IP65, double-wall insulated, active cooling & heating' },
       { parameter: 'Single-Phase Systems', value: '1–10 kW' },
       { parameter: 'Three-Phase Systems', value: 'Up to 30 kW' },
@@ -697,7 +697,7 @@ export const en: TranslationSchema = {
     navigationTitle: 'Navigation',
     languageTitle: 'Language',
     contactsTitle: 'Contact Information',
-    contactsNote: 'Official contact details will be published in the next release.',
+    contactsNote: 'Office address and email are in the contacts block above',
     copyright: '© 2026 GridGuard™. All rights reserved.',
     disclaimer:
       'Official presentation platform. Pilot deployment metrics reflect figures reported in the GridGuard™ project presentation.',

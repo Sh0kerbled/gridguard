@@ -12,10 +12,10 @@ export function ProblemSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+            <p className="text-sm font-medium text-[#0F4C81]">
               {t.problem.eyebrow}
             </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
               {t.problem.title}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">
@@ -25,7 +25,7 @@ export function ProblemSection() {
 
           {/* 4 Critical Highway Dependencies */}
           <div className="mt-12">
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="text-sm font-medium text-slate-500">
               {t.problem.dependenciesTitle}
             </h3>
             <div className="mt-5 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
@@ -36,7 +36,7 @@ export function ProblemSection() {
                     key={idx}
                     className="flex flex-col rounded-xl border border-slate-200/90 bg-white p-6 transition-colors hover:border-[#0F4C81]/40"
                   >
-                    <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0F4C81]/[0.08] text-[#0F4C81]">
+                    <div className="text-[#0F4C81]">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
                     <h4 className="mt-4 text-base font-semibold text-[#0B1F3A]">{dep.title}</h4>
@@ -49,7 +49,7 @@ export function ProblemSection() {
 
           {/* Problem -> Consequences -> Need Flow */}
           <div className="mt-14">
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-500">
+            <h3 className="text-sm font-medium text-slate-500">
               {t.problem.flowTitle}
             </h3>
             <div className="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
@@ -66,7 +66,7 @@ export function ProblemSection() {
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`font-mono-tech text-xs font-semibold uppercase tracking-wider ${
+                        className={`font-mono-tech text-sm font-medium ${
                           isLast ? 'text-sky-300' : 'text-[#0F4C81]'
                         }`}
                       >
@@ -86,11 +86,11 @@ export function ProblemSection() {
                     >
                       {step.title}
                     </h4>
-                    <ul className="mt-4 space-y-2.5">
+                    <ul className="mt-4 space-y-3">
                       {step.items.map((item, i) => (
                         <li
                           key={i}
-                          className={`flex items-start gap-2.5 text-sm leading-snug ${
+                          className={`flex items-start gap-3 text-sm leading-snug ${
                             isLast ? 'text-slate-200' : 'text-slate-600'
                           }`}
                         >
@@ -118,10 +118,10 @@ export function ProblemSection() {
                   <AlertTriangle className="h-6 w-6" aria-hidden="true" />
                 </div>
                 <div>
-                  <div className="text-[11px] font-semibold uppercase tracking-wider text-amber-800">
+                  <div className="text-xs font-medium text-amber-800">
                     {t.problem.criticalStatBadge}
                   </div>
-                  <div className="font-mono-tech text-3xl font-bold text-[#0B1F3A]">
+                  <div className="font-mono-tech text-3xl font-semibold text-[#0B1F3A]">
                     {t.problem.criticalStatValue}
                   </div>
                 </div>

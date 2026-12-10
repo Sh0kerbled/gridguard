@@ -10,7 +10,7 @@ export function Logo({ inverted = false, compact = false, hideSubtitleMobile = f
   const { t } = useI18n();
 
   return (
-    <div className="flex min-w-0 items-center gap-2.5 sm:gap-3 select-none">
+    <div className="flex min-w-0 items-center gap-3 sm:gap-3 select-none">
       <div
         className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border ${
           inverted
@@ -44,7 +44,7 @@ export function Logo({ inverted = false, compact = false, hideSubtitleMobile = f
           <div
             className={`${
               hideSubtitleMobile ? 'hidden sm:block' : 'block'
-            } text-[11px] leading-tight truncate max-w-[240px] lg:max-w-[300px] ${
+            } text-xs leading-snug max-w-[260px] ${
               inverted ? 'text-slate-300' : 'text-slate-500'
             }`}
           >

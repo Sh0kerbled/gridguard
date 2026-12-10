@@ -12,10 +12,10 @@ export function ClimateSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+            <p className="text-sm font-medium text-[#0F4C81]">
               {t.climate.eyebrow}
             </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
               {t.climate.title}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">{t.climate.lead}</p>
@@ -29,7 +29,7 @@ export function ClimateSection() {
             </div>
 
             <div className="mt-5 flex items-center gap-4">
-              <span className="font-mono-tech text-xl font-bold text-[#0F4C81] sm:text-2xl">
+              <span className="font-mono-tech text-xl font-semibold text-[#0F4C81] sm:text-2xl">
                 {t.climate.rangeMin}
               </span>
               <div className="relative h-3 flex-1 overflow-hidden rounded-full bg-slate-100">
@@ -40,7 +40,7 @@ export function ClimateSection() {
                   }}
                 />
               </div>
-              <span className="font-mono-tech text-xl font-bold text-amber-700 sm:text-2xl">
+              <span className="font-mono-tech text-xl font-semibold text-amber-700 sm:text-2xl">
                 {t.climate.rangeMax}
               </span>
             </div>
@@ -60,7 +60,7 @@ export function ClimateSection() {
                     className="rounded-xl border border-slate-200/90 bg-white p-5"
                   >
                     <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#0F4C81]/[0.08] text-[#0F4C81]">
-                      <Icon className="h-4.5 w-4.5" aria-hidden="true" />
+                      <Icon className="h-4 w-4" aria-hidden="true" />
                     </div>
                     <h4 className="mt-4 text-sm font-semibold text-[#0B1F3A]">{feat.title}</h4>
                     <p className="mt-2 text-xs leading-relaxed text-slate-600">
@@ -104,11 +104,11 @@ export function ClimateSection() {
 
                     <p className="mt-3 text-sm leading-relaxed text-slate-600">{opt.description}</p>
 
-                    <ul className="mt-5 space-y-2.5 border-t border-slate-100 pt-5">
+                    <ul className="mt-5 space-y-3 border-t border-slate-100 pt-5">
                       {opt.specs.map((spec, i) => (
-                        <li key={i} className="flex items-start gap-2.5 text-sm text-slate-700">
+                        <li key={i} className="flex items-start gap-3 text-sm text-slate-700">
                           <Check
-                            className="mt-0.5 h-4 w-4 shrink-0 text-[#0891B2]"
+                            className="mt-0.5 h-4 w-4 shrink-0 text-[#0F4C81]"
                             aria-hidden="true"
                           />
                           <span>{spec}</span>

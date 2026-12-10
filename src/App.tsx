@@ -19,10 +19,10 @@ export function App() {
         <Header />
         <main>
           <HeroSection />
+          <ArchitectureSection />
           <ProblemSection />
           <SolutionSection />
           <PilotSection />
-          <ArchitectureSection />
           <ClimateSection />
           <SecuritySection />
           <MonitoringSection />

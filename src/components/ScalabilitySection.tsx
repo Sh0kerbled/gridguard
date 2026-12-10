@@ -10,10 +10,10 @@ export function ScalabilitySection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#0F4C81]">
+            <p className="text-sm font-medium text-[#0F4C81]">
               {t.scalability.eyebrow}
             </p>
-            <h2 className="mt-3 text-2xl font-bold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
+            <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#0B1F3A] sm:text-3xl lg:text-[2.15rem] lg:leading-tight">
               {t.scalability.title}
             </h2>
             <p className="mt-4 text-base leading-relaxed text-slate-600">{t.scalability.lead}</p>
@@ -34,7 +34,7 @@ export function ScalabilitySection() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3">
-                      <span className="text-xs font-semibold uppercase tracking-wider text-[#0F4C81]">
+                      <span className="text-sm font-medium text-[#0F4C81]">
                         {tier.badge}
                       </span>
                       <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#0B1F3A] text-white">
@@ -42,8 +42,8 @@ export function ScalabilitySection() {
                       </div>
                     </div>
 
-                    <h3 className="mt-4 text-xl font-bold text-[#0B1F3A]">{tier.title}</h3>
-                    <div className="font-mono-tech mt-2 text-3xl font-bold tracking-tight text-[#0F4C81]">
+                    <h3 className="mt-4 text-xl font-semibold text-[#0B1F3A]">{tier.title}</h3>
+                    <div className="font-mono-tech mt-2 text-3xl font-semibold tracking-tight text-[#0F4C81]">
                       {tier.power}
                     </div>
                     <p className="mt-3 text-sm leading-relaxed text-slate-600">
@@ -51,10 +51,10 @@ export function ScalabilitySection() {
                     </p>
                   </div>
 
-                  <ul className="mt-6 space-y-2.5 border-t border-slate-200/80 pt-5">
+                  <ul className="mt-6 space-y-3 border-t border-slate-200/80 pt-5">
                     {tier.applications.map((app, i) => (
-                      <li key={i} className="flex items-center gap-2.5 text-sm font-medium text-slate-700">
-                        <Check className="h-4 w-4 shrink-0 text-[#0891B2]" aria-hidden="true" />
+                      <li key={i} className="flex items-center gap-3 text-sm font-medium text-slate-700">
+                        <Check className="h-4 w-4 shrink-0 text-[#0F4C81]" aria-hidden="true" />
                         <span>{app}</span>
                       </li>
                     ))}
